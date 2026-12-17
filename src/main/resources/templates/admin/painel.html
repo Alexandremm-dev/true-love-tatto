@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Painel — True Love Tattoo</title>
+  <link rel="stylesheet" href="/admin-assets/admin.css">
+</head>
+<body>
+  <header class="top">
+    <strong>♥ Painel True Love</strong>
+    <div><a href="/" target="_blank" rel="noopener">Ver site</a> <button id="logout" class="link">Sair</button></div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab is-active" data-tab="textos">Textos e contatos</button>
+    <button class="tab" data-tab="imagens">Fotos do site</button>
+    <button class="tab" data-tab="portfolio">Portfólio</button>
+    <button class="tab" data-tab="avaliacoes">Avaliações <span id="pendingBadge" class="badge" hidden></span></button>
+  </nav>
+
+  <main>
+    <section id="textos" class="panel is-active">
+      <form id="contentForm" class="card grid-form"></form>
+    </section>
+
+    <section id="imagens" class="panel">
+      <div class="card">
+        <h2>Foto de destaque (início)</h2>
+        <img id="prevHero" class="preview" alt="">
+        <input type="file" accept="image/*" data-target="hero">
+      </div>
+      <div class="card">
+        <h2>Foto do artista</h2>
+        <img id="prevArtist" class="preview" alt="">
+        <input type="file" accept="image/*" data-target="artist">
+      </div>
+    </section>
+
+    <section id="portfolio" class="panel">
+      <form id="addForm" class="card grid-form">
+        <h2>Adicionar tatuagem</h2>
+        <label>Título <input name="title" maxlength="120" required></label>
+        <label>Categoria <select name="category" required></select></label>
+        <label>Foto <input type="file" name="image" accept="image/*" required></label>
+        <button class="btn" type="submit">Adicionar</button>
+      </form>
+      <div id="portfolioList" class="items"></div>
+    </section>
+
+    <section id="avaliacoes" class="panel">
+      <div class="filters">
+        <button class="chip is-active" data-status="pending">Pendentes</button>
+        <button class="chip" data-status="approved">Aprovadas</button>
+        <button class="chip" data-status="hidden">Ocultas</button>
+        <button class="chip" data-status="all">Todas</button>
+      </div>
+      <div id="reviewList" class="items"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="/admin-assets/admin.js" defer></script>
+</body>
+</html>

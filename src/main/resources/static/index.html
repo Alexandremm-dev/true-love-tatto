@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>True Love Tattoo | Tatuagem Realista por Rafael — Itaquera, SP</title>
+  <meta name="description" content="True Love Tattoo — tatuagens realistas por Rafael em Itaquera, São Paulo. Atendimento com hora marcada.">
+  <meta name="theme-color" content="#050505">
+  <meta property="og:title" content="True Love Tattoo — Rafael | Realismo">
+  <meta property="og:description" content="Eternizo memórias na pele. Tatuagem realista em Itaquera, São Paulo.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"TattooParlor","name":"True Love Tattoo",
+   "address":{"@type":"PostalAddress","addressLocality":"Itaquera, São Paulo","addressCountry":"BR"},
+   "sameAs":["https://www.instagram.com/truelovetattoooficial/"]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="True Love Tattoo — início">
+        <span class="logo__mark">TL</span>
+        <span class="logo__text">
+          <span class="logo__top">TRUE LOVE</span>
+          <span class="logo__bottom">TATTOO</span>
+        </span>
+      </a>
+      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#inicio">Início</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato">Contato</a>
+        <button class="btn btn--gold js-booking" type="button">Agendamento</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ============ TELA INICIAL ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__media" id="heroMedia" role="img" aria-label="Fotografia de destaque de tatuagem realista"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <p class="hero__sparkle" aria-hidden="true">✦</p>
+        <h1 class="hero__title">
+          <span data-c="brand">TRUE LOVE</span>
+          <span>TATTOO</span>
+        </h1>
+        <p class="hero__artist" data-c="artistName">Rafael</p>
+        <p class="hero__meta">
+          <span data-c="specialty">Realismo</span> ·
+          <span data-c="location">Itaquera, São Paulo</span>
+        </p>
+        <div class="hero__actions">
+          <a href="#portfolio" class="btn btn--gold">Começa meu trabalho</a>
+          <button class="btn btn--ghost js-booking" type="button">Agendamento</button>
+        </div>
+      </div>
+
+      <div class="hero__strip">
+        <div class="rating-card">
+          <span class="rating-card__label">Avaliação dos clientes</span>
+          <div class="rating-card__row">
+            <span class="rating-card__value" id="ratingValue">0,0</span>
+            <span class="stars-static" id="cardStars" aria-hidden="true">☆☆☆☆☆</span>
+          </div>
+          <span class="rating-card__count" id="cardCount">sem avaliações ainda</span>
+        </div>
+        <div class="thumb-strip" id="thumbStrip" aria-label="Trabalhos recentes"></div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFÓLIO ============ -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Port<em>fólio</em></h2>
+          <div class="ornament" aria-hidden="true"><i></i></div>
+          <p class="section__sub">Toque em uma foto para ampliar.</p>
+        </div>
+        <div class="filters" role="tablist" aria-label="Categorias">
+          <button class="chip is-active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+          <button class="chip" data-filter="realismo" role="tab" aria-selected="false">Realismo</button>
+          <button class="chip" data-filter="masculinas" role="tab" aria-selected="false">Masculinas</button>
+          <button class="chip" data-filter="femininas" role="tab" aria-selected="false">Femininas</button>
+          <button class="chip" data-filter="fechamentos" role="tab" aria-selected="false">Fechamentos</button>
+          <button class="chip" data-filter="recentes" role="tab" aria-selected="false">Recentes</button>
+        </div>
+        <div class="grid" id="gallery" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section section--dark" id="sobre">
+      <div class="container about">
+        <div class="about__photo" id="artistPhoto" role="img" aria-label="Foto do tatuador Rafael"></div>
+        <div>
+          <div class="section__head" style="text-align:left">
+            <h2 class="section__title" data-c="aboutTitle">Sobre o artista</h2>
+            <div class="ornament" style="justify-content:flex-start" aria-hidden="true"><i></i></div>
+          </div>
+          <p class="about__text" data-c="aboutText"></p>
+          <ul class="facts">
+            <li><span>Artista</span><strong data-c="artistName"></strong></li>
+            <li><span>Marca</span><strong>True Love Tattoo</strong></li>
+            <li><span>Especialidade</span><strong data-c="specialty"></strong></li>
+            <li><span>Local</span><strong data-c="location"></strong></li>
+            <li><span>Atendimento</span><strong data-c="attendance"></strong></li>
+          </ul>
+          <button class="btn btn--gold js-booking" type="button">Agendamento</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AVALIAÇÕES ============ -->
+    <section class="section" id="avaliacoes">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Avalia<em>ções</em></h2>
+          <div class="ornament" aria-hidden="true"><i></i></div>
+        </div>
+        <div class="rating-summary">
+          <span class="rating-summary__avg" id="avg">0,0</span>
+          <span class="stars-static" id="avgStars" aria-hidden="true">☆☆☆☆☆</span>
+          <span id="total">Seja o primeiro a avaliar</span>
+        </div>
+        <div class="reviews" id="reviewList"></div>
+
+        <form class="review-form" id="reviewForm" novalidate>
+          <h3>Avalie o trabalho</h3>
+          <fieldset class="stars-input">
+            <legend>Sua nota: <strong id="ratingLabel">0</strong> de 5</legend>
+            <div class="stars-input__row" id="starRow">
+              <button type="button" class="star" data-v="1" aria-label="1 estrela">★</button>
+              <button type="button" class="star" data-v="2" aria-label="2 estrelas">★</button>
+              <button type="button" class="star" data-v="3" aria-label="3 estrelas">★</button>
+              <button type="button" class="star" data-v="4" aria-label="4 estrelas">★</button>
+              <button type="button" class="star" data-v="5" aria-label="5 estrelas">★</button>
+              <button type="button" class="star-clear" id="starClear">zerar</button>
+            </div>
+          </fieldset>
+          <label>Seu nome (opcional)
+            <input type="text" name="name" maxlength="60" autocomplete="name">
+          </label>
+          <label>Sua avaliação
+            <textarea name="text" rows="4" minlength="10" maxlength="1000" required></textarea>
+          </label>
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn btn--gold" type="submit">Enviar avaliação</button>
+          <p class="form-msg" id="reviewMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="section section--dark" id="contato">
+      <div class="container contact">
+        <div class="section__head">
+          <h2 class="section__title">Con<em>tato</em></h2>
+          <div class="ornament" aria-hidden="true"><i></i></div>
+          <p class="section__sub"><span data-c="attendance"></span> · <span data-c="location"></span></p>
+        </div>
+        <div class="contact__buttons">
+          <a class="btn btn--whats js-wa" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn--ghost js-ig" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#inicio" class="logo">
+        <span class="logo__mark">TL</span>
+        <span class="logo__text">
+          <span class="logo__top">TRUE LOVE</span>
+          <span class="logo__bottom">TATTOO</span>
+        </span>
+      </a>
+      <p>Tatuador <strong data-c="artistName"></strong> · <span data-c="location"></span></p>
+      <p class="footer__links">
+        <a class="js-ig" target="_blank" rel="noopener">Instagram</a>
+        <a class="js-wa" target="_blank" rel="noopener">WhatsApp</a>
+      </p>
+      <p class="footer__copy">© <span id="year"></span> True Love Tattoo. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Janela de agendamento -->
+  <div class="modal" id="bookingModal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+      <button class="modal__close" data-close aria-label="Fechar">×</button>
+      <div class="ornament" aria-hidden="true"><i></i></div>
+      <h2 id="bookingTitle">Agendamento</h2>
+      <p>O atendimento é <strong data-c="attendance"></strong>.<br>Fale direto com o Rafael:</p>
+      <a class="btn btn--whats btn--block js-wa" target="_blank" rel="noopener">Conversar no WhatsApp</a>
+      <a class="btn btn--ghost btn--block js-ig" target="_blank" rel="noopener" style="margin-top:.6rem">Ver Instagram</a>
+    </div>
+  </div>
+
+  <!-- Foto ampliada -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <button class="lightbox__close" data-close aria-label="Fechar">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Anterior">‹</button>
+    <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Próxima">›</button>
+  </div>
+
+  <a class="wa-float js-wa" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+      <path d="M16 3.8A11.6 11.6 0 0 0 6 21.4L4.4 27.4l6.2-1.5A11.6 11.6 0 1 0 16 3.8Z"/>
+      <path d="M12.3 11.6c-.4.9-.1 2 .6 3.2 1.1 1.8 2.9 3.3 4.8 4 .9.3 1.7.3 2.3-.2.3-.3.6-.9.5-1.2 0-.2-.9-.7-1.2-.9-.3-.1-.5 0-.7.3l-.4.6c-1-.5-2.2-1.6-2.7-2.7l.7-.5c.2-.2.3-.4.2-.7-.2-.4-.6-1.1-.9-1.4-.2-.2-.5-.2-.7-.1Z"/>
+    </svg>
+  </a>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
